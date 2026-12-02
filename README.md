@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/airdropjepe45-svg/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/airdropjepe45-svg/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
-A checkers engine in a single `main.py` (3,304 bytes, LZMA-packed),
+A checkers engine in a single `main.py` (3,180 bytes, LZMA-packed),
 Python 3.13 standard library only, entered in the
 [Tiny Checkers bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 on make.fun.
