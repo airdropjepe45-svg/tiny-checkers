@@ -1,1 +1,23 @@
-# tiny-checkersTiny Checkers engine: bitboard alpha-beta in 3,124 bytes of Python
+# Tiny Checkers engine
+
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/airdropjepe45-svg/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/airdropjepe45-svg/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
+A checkers engine in a single `main.py` (3,124 bytes, LZMA-packed),
+Python 3.13 standard library only, entered in the
+[Tiny Checkers bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+on make.fun.
+
+## How it plays
+
+- Bitboard move generation for English draughts (compulsory capture,
+  multi-jumps, crowning ends the move).
+- Negamax alpha-beta search with a fixed budget of 15,000 nodes per
+  move — sized by nodes, never by the clock, so replays are identical.
+- Capture extension: forcing capture sequences are searched deeper.
+- Transposition table (2^18 entries) with exact/lower/upper bounds.
+- Evaluation: man 100, king 175, mobility 3 per legal move, plus
+  advancement and back-rank terms.
+
+Practice trial (local grade): Elo 1296, 4 wins / 15 draws / 5 losses.
